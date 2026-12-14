@@ -11,7 +11,7 @@ on:
 jobs:
   process-statistics:
     name: Download statistics from GitHub and combine them
-    runs-on: ubuntu-22.04
+    runs-on: commure-rops-4c8g
     steps:
       - name: Checkout source code
         uses: actions/checkout@v4
