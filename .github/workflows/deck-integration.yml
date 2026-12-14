@@ -31,7 +31,7 @@ jobs:
 
   deck-integration:
     name: Gateway decK integration tests
-    runs-on: ubuntu-22.04
+    runs-on: commure-rops-4c8g
     needs: build
     timeout-minutes: 5
 

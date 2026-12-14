@@ -18,7 +18,7 @@ jobs:
   lint:
     name: lint
 
-    runs-on: ubuntu-22.04
+    runs-on: commure-rops-4c8g
 
     defaults:
       run:
